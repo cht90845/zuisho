@@ -1,47 +1,42 @@
-# Zuisho 0.5.0 on a NAS or a cloud machine (https://github.com/cht90845/zuisho).
-#   cp .env.example .env      then fill in the two passwords (and the folders, if not the defaults)
-#   docker compose up -d      the first account's setup code: docker compose logs zuisho | grep "setup code"
-# Optional Cloudflare helper: `docker compose --profile cloudflare up -d`, then turn it on in
-# 設定 → 來源 → Cloudflare 輔助 with the address http://flaresolverr:8191.
+# Zuisho 0.5.0 server with Docker. Guide (Chinese): https://cht90845.github.io/zuisho/guide-docker.html
+#
+#   1. Put this file and env.example in one folder; copy env.example to .env and fill in the two passwords.
+#   2. docker compose up -d
+#   3. The first account's setup code:  docker compose logs zuisho | grep "setup code"
+#   4. Open http://<this machine>:8080 and create the first account with it.
+#
+# Optional Cloudflare helper: docker compose --profile cloudflare up -d
+# (then in Zuisho's settings, Sources > Cloudflare helper, use http://flaresolverr:8191).
 name: zuisho
 
 services:
   zuisho:
     image: ${ZUISHO_IMAGE:-ghcr.io/cht90845/zuisho:0.5.0}
     restart: unless-stopped
-    # The image's user is 10001:10001. On a NAS whose shared folders belong to another account, run as that account
-    # (Synology: `id <user>` over SSH) and give the folders below to it.
+    # Runs as 10001:10001. On a NAS whose shared folders belong to another account, set ZUISHO_UID/ZUISHO_GID in .env
+    # to that account (Synology: `id <user>` over SSH).
     user: "${ZUISHO_UID:-10001}:${ZUISHO_GID:-10001}"
     depends_on:
       db: { condition: service_healthy }
       engine: { condition: service_started }
     ports:
-      # 127.0.0.1 when a tunnel or reverse proxy on this machine is the only way in (Cloudflare Tunnel, Caddy, tailscale serve).
       - "${ZUISHO_BIND:-0.0.0.0}:${ZUISHO_PORT:-8080}:8080"
     environment:
-      # An install made before the rename (Shoko): set ZUISHO_DB_NAME=shoko and ZUISHO_DB_USER=shoko (and
-      # COMPOSE_PROJECT_NAME=shoko for its volumes) in .env; see docs/rename.md.
-      ZUISHO_DB_URL: jdbc:postgresql://db:5432/${ZUISHO_DB_NAME:-zuisho}
-      ZUISHO_DB_USER: ${ZUISHO_DB_USER:-zuisho}
+      ZUISHO_DB_URL: jdbc:postgresql://db:5432/zuisho
+      ZUISHO_DB_USER: zuisho
       ZUISHO_DB_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
       ZUISHO_ENGINE_URL: http://engine:4567
       ZUISHO_ENGINE_USER: zuisho
       ZUISHO_ENGINE_PASSWORD: ${ENGINE_PASSWORD:?set ENGINE_PASSWORD in .env}
       ZUISHO_DATA_DIR: /data
       ZUISHO_MEDIA_DIR: /media
-      # true once it is reached over https (Cloudflare Tunnel, Tailscale serve, a reverse proxy); plain http at home: false.
       ZUISHO_COOKIE_SECURE: ${ZUISHO_COOKIE_SECURE:-false}
-      # Behind a reverse proxy or tunnel: the header carrying the visitor's address, e.g. CF-Connecting-IP.
       ZUISHO_CLIENT_IP_HEADER: ${ZUISHO_CLIENT_IP_HEADER:-}
       TZ: ${TZ:-Asia/Taipei}
     volumes:
-      # Backups, covers, uploads, the Android app's updates.
-      - ${ZUISHO_DATA:-zuisho-data}:/data
-      # Downloaded chapters: the big one; a NAS share is a good place for it.
-      - ${ZUISHO_MEDIA:-zuisho-media}:/media
-      # Your own books to scan (本機匯入, folder /import/...). Append :ro to keep Zuisho from writing there (uploading
-      # into an import folder from the web page then fails).
-      - ${ZUISHO_IMPORT:-./import}:/import
+      - ${ZUISHO_DATA:-zuisho-data}:/data       # backups, covers, uploads
+      - ${ZUISHO_MEDIA:-zuisho-media}:/media    # downloaded chapters (the big one)
+      - ${ZUISHO_IMPORT:-./import}:/import      # your own files for Zuisho to scan
     healthcheck:
       test: ["CMD", "curl", "-fsS", "-o", "/dev/null", "http://127.0.0.1:8080/api/v1/health"]
       interval: 30s
@@ -53,26 +48,23 @@ services:
     image: postgres:18
     restart: unless-stopped
     environment:
-      POSTGRES_USER: ${ZUISHO_DB_USER:-zuisho}
-      POSTGRES_DB: ${ZUISHO_DB_NAME:-zuisho}
+      POSTGRES_USER: zuisho
+      POSTGRES_DB: zuisho
       POSTGRES_PASSWORD: ${DB_PASSWORD:?set DB_PASSWORD in .env}
-      # As the desktop package does (initdb -E UTF8 --locale=C). Only read when the database is first made.
       POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=C"
       TZ: ${TZ:-Asia/Taipei}
     volumes:
-      # PostgreSQL 18's image keeps its data in /var/lib/postgresql/18/docker: mount the parent, as its docs say.
       - ${DB_DATA:-db-data}:/var/lib/postgresql
-    # No port published: only Zuisho talks to it, over the compose network.
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      test: ["CMD-SHELL", "pg_isready -U zuisho -d zuisho"]
       interval: 10s
       timeout: 5s
       start_period: 30s
       retries: 10
     shm_size: 256mb
 
-  # Runs the Mihon extensions: Suwayomi-Server (MPL-2.0), the unmodified upstream image; its source is
-  # https://github.com/Suwayomi/Suwayomi-Server. Only Zuisho talks to it: no port published.
+  # Runs the extensions: Suwayomi-Server (MPL-2.0), the unmodified upstream image
+  # (source: https://github.com/Suwayomi/Suwayomi-Server). Only Zuisho talks to it.
   engine:
     image: ${ENGINE_IMAGE:-ghcr.io/suwayomi/suwayomi-server:preview}
     restart: unless-stopped
@@ -87,7 +79,6 @@ services:
     volumes:
       - ${ENGINE_DATA:-engine-data}:/home/suwayomi/.local/share/Tachidesk
     healthcheck:
-      # Any HTTP answer (401 without the password) means it is up; curl comes with the image.
       test: ["CMD-SHELL", "curl -s -o /dev/null http://127.0.0.1:4567/ || exit 1"]
       interval: 30s
       timeout: 5s
