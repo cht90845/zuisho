@@ -1,0 +1,95 @@
+Zuisho 使用條款
+================
+
+版權所有 © Zuisho 作者。保留一切未明示授與的權利。
+
+使用、安裝或轉發 Zuisho（包括 Android App、Windows 版、伺服器與其映像，以下合稱「本軟體」），即表示你同意以下條款。不同意的話，請不要使用。
+
+1. 授權範圍
+   (1) 你可以免費使用本軟體，個人或團體使用都可以。
+   (2) 你可以把未經修改的官方安裝檔、映像原樣轉給他人，但不得收取費用，也不得冒稱是你製作的。
+   (3) 你不得：販售或出租本軟體；散佈修改過的版本，或把本軟體包進其他軟體一起散佈；
+       移除或更改本軟體中的版權與授權聲明；在法律允許的範圍內，對本軟體進行反組譯、反編譯或還原工程。
+   (4) 本軟體所含的第三方開放原始碼元件，依其各自的授權使用（見 THIRD-PARTY-NOTICES 或 App 內「開放原始碼授權」），
+       本條款不限制你依那些授權所享有的權利。
+
+2. 內容與來源
+   (1) 本軟體只是閱讀與管理工具。本軟體不附帶、不提供、也不推薦任何擴充、擴充庫、外掛、網站或內容。
+   (2) 要加入哪些擴充庫、安裝哪些擴充、讀取哪些網站或檔案，全由你自己選擇，你須自行確認有權取得與使用那些內容，
+       並遵守你所在地的法律與各網站的使用條款。
+   (3) 擴充與外掛由第三方製作，本軟體的作者無法控制，也不為其內容、功能或安全性負責。
+
+3. 禁止的用途
+   你不得使用本軟體侵害他人的著作權或其他權利，也不得用於任何違法的目的。
+
+4. 成人內容
+   本軟體預設不顯示標示為 18+ 的擴充與內容。打開這項設定，表示你確認自己已達所在地法定成年年齡，並自行負責。
+
+5. 不提供任何保證
+   本軟體依「現狀」提供，不附帶任何明示或默示的保證，包括但不限於適售性、特定用途適用性及不侵權的保證。
+
+6. 責任限制
+   在法律允許的最大範圍內，本軟體的作者對因使用或無法使用本軟體而產生的任何損害，包括資料遺失、
+   營業損失或其他直接、間接、附帶或衍生的損害，均不負賠償責任，即使已被告知可能發生此類損害亦同。
+
+7. 條款的變更與終止
+   (1) 作者可以修改本條款；新版本的條款隨新版本的軟體發布，並適用於該版本。
+   (2) 你違反本條款時，本條款授與你的權利自動終止，你應停止使用並刪除本軟體。
+
+8. 其他
+   本條款的任何一部分若被認定無效，其餘部分仍然有效。
+
+
+Zuisho Terms of Use
+===================
+
+Copyright © the Zuisho authors. All rights not expressly granted are reserved.
+
+By using, installing or passing on Zuisho (the Android app, the Windows version, the server and its image; together
+"the Software"), you agree to these terms. If you do not agree, do not use it.
+
+1. Licence
+   (1) You may use the Software free of charge, alone or as a group.
+   (2) You may pass on the official, unmodified installers and images as they are, without charging for them and
+       without claiming to have made them.
+   (3) You may not: sell or rent the Software; distribute modified versions, or distribute the Software bundled into
+       other software; remove or alter its copyright and licence notices; to the extent permitted by law,
+       disassemble, decompile or reverse-engineer it.
+   (4) The third-party open-source components in the Software are used under their own licences (see
+       THIRD-PARTY-NOTICES, or "開放原始碼授權" in the app); these terms do not restrict your rights under them.
+
+2. Content and sources
+   (1) The Software is a reading and library tool only. It does not include, provide or recommend any extension,
+       extension repository, plugin, website or content.
+   (2) Which repositories you add, which extensions you install, and which websites or files you read are your own
+       choice. You are responsible for making sure you have the right to obtain and use that content, and for
+       following the law where you are and the terms of the websites you use.
+   (3) Extensions and plugins are made by third parties. The authors of the Software do not control them and are not
+       responsible for their content, behaviour or safety.
+
+3. Prohibited use
+   You may not use the Software to infringe copyright or any other right of others, or for any unlawful purpose.
+
+4. Adult content
+   By default the Software does not show extensions and content marked 18+. Turning that setting on means you confirm
+   you are of legal age where you are, and you do so on your own responsibility.
+
+5. No warranty
+   The Software is provided "as is", without warranty of any kind, express or implied, including but not limited to
+   the warranties of merchantability, fitness for a particular purpose and non-infringement.
+
+6. Limitation of liability
+   To the maximum extent permitted by law, the authors of the Software are not liable for any damage arising from the
+   use of, or inability to use, the Software, including loss of data, loss of business, or any direct, indirect,
+   incidental or consequential damage, even if advised of the possibility of such damage.
+
+7. Changes and termination
+   (1) The authors may change these terms; a new version of the terms comes with, and applies to, a new version of the
+       Software.
+   (2) If you breach these terms, the rights they grant you end automatically, and you must stop using and delete the
+       Software.
+
+8. General
+   If any part of these terms is held invalid, the rest remains in effect.
+
+If the two language versions differ, the Chinese version prevails.
