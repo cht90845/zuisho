@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>使用說明 · Zuisho</title>
+<meta name="description" content="Zuisho：手機、電腦、自己的伺服器都能用的漫畫與小說書庫和閱讀器，閱讀進度跨裝置同步。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
+  <nav><a href="index.html">首頁</a><a href="download.html">下載</a><a href="guide.html" class=on>文件</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
+</header>
+<main>
+<div class="with-side"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html" class=on>開始之前</a><a href="guide-phone.html">只用手機</a><a href="guide-desktop.html">電腦版</a><a href="guide-docker.html">伺服器（Docker）</a><a href="guide-connect.html">從外面連回家</a><a href="guide-extensions.html">擴充與來源</a><a href="guide-offline.html">離線閱讀</a><a href="guide-fill.html">手機補齊</a><a href="guide-backup.html">備份與搬家</a><a href="guide-translate.html">翻譯</a><span class="side-title">其他</span><a href="faq.html">常見問題</a></aside><div class="doc"><h1>開始之前</h1>
+<p>Zuisho 有三種裝法，可以只用一種，也可以搭配：</p>
+<table>
+  <tr><th></th><th>適合</th><th>資料放在</th></tr>
+  <tr><td><a href="guide-phone.html">Android App</a></td><td>只在手機上讀；或登入伺服器，跟其他裝置同步</td><td>手機（單機）／伺服器</td></tr>
+  <tr><td><a href="guide-desktop.html">Windows 版</a></td><td>在電腦上讀；或開放給家裡的手機、平板當伺服器；或登入別台伺服器</td><td>這台電腦</td></tr>
+  <tr><td><a href="guide-docker.html">伺服器（Docker）</a></td><td>NAS 或雲端主機，24 小時開著，給全家的裝置用</td><td>NAS／主機</td></tr>
+</table>
+
+<h2>常見的搭配</h2>
+<ul>
+  <li><strong>只有一支手機</strong>：裝 App 就好，不用伺服器。</li>
+  <li><strong>手機＋常開的電腦</strong>：電腦裝 Windows 版、開放成伺服器，手機登入它。電腦關機時，手機還能讀已經存到手機的章節。</li>
+  <li><strong>有 NAS</strong>：NAS 跑 Docker 版，手機、電腦都登入它。</li>
+</ul>
+
+<h2>幾個名詞</h2>
+<dl>
+  <dt>伺服器</dt><dd>保存書庫、下載章節、讓多台裝置同步的那一台：Windows 版開放後的電腦，或 Docker 版。</dd>
+  <dt>擴充／小說外掛</dt><dd>告訴 Zuisho 怎麼從某個網站讀作品的小程式。漫畫用 Mihon 格式的擴充，小說用 LNReader 格式的外掛。Zuisho 不附任何一個，見<a href="guide-extensions.html">擴充與來源</a>。</dd>
+  <dt>擴充庫</dt><dd>一份擴充清單的網址。加入後才能安裝裡面的擴充。</dd>
+</dl>
+</div></div>
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
+</footer>
+</body>
+</html>

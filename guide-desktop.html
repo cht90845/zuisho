@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>電腦版 · Zuisho</title>
+<meta name="description" content="Zuisho：手機、電腦、自己的伺服器都能用的漫畫與小說書庫和閱讀器，閱讀進度跨裝置同步。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
+  <nav><a href="index.html">首頁</a><a href="download.html">下載</a><a href="guide.html" class=on>文件</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
+</header>
+<main>
+<div class="with-side"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html">開始之前</a><a href="guide-phone.html">只用手機</a><a href="guide-desktop.html" class=on>電腦版</a><a href="guide-docker.html">伺服器（Docker）</a><a href="guide-connect.html">從外面連回家</a><a href="guide-extensions.html">擴充與來源</a><a href="guide-offline.html">離線閱讀</a><a href="guide-fill.html">手機補齊</a><a href="guide-backup.html">備份與搬家</a><a href="guide-translate.html">翻譯</a><span class="side-title">其他</span><a href="faq.html">常見問題</a></aside><div class="doc"><h1>電腦版（Windows）</h1>
+<p>Windows 版是一個完整的 Zuisho 伺服器，加上它自己的視窗。Java、資料庫和擴充引擎都已經包在裡面，不需要另外安裝。</p>
+
+<h2>安裝</h2>
+<ol>
+  <li>從<a href="download.html">下載頁</a>下載安裝程式並執行，不需要系統管理員權限。</li>
+  <li>打開後依畫面完成第一次設定。之後 Zuisho 會在右下角系統匣常駐，選單裡有它所有的開關。</li>
+  <li>擴充引擎第一次啟動時會下載它需要的瀏覽器（約 270 MB），之後就不用了。</li>
+</ol>
+<p class="fine">資料放在 <code>%LOCALAPPDATA%\Zuisho</code>；系統匣選單的「開啟資料夾」會打開它。</p>
+
+<h2>讓手機、平板也能用（開放成伺服器）</h2>
+<ol>
+  <li>系統匣的 Zuisho 圖示按右鍵，勾「開放成伺服器，讓手機、平板連線」，依指示設定密碼。</li>
+  <li>選單會列出這台電腦的網址（按一下複製）。</li>
+  <li>手機 App 到「設定 → 這台裝置 → 同步」選「連線到伺服器」，填這個網址與帳號密碼。</li>
+</ol>
+<p>同一個家裡的網路就能連。在外面也要用，見<a href="guide-connect.html">從外面連回家</a>。</p>
+<p class="fine">建議一併勾「開機時自動啟動」，電腦開著，手機就連得到。</p>
+
+<h2>登入別台伺服器</h2>
+<p>已經有伺服器（NAS，或另一台開放成伺服器的電腦）時，這台電腦可以直接用它的書庫，像手機登入一樣：</p>
+<ol>
+  <li>系統匣選「登入伺服器…」，填伺服器網址、帳號和密碼。</li>
+  <li>Zuisho 的視窗就換成伺服器上的書庫。這台電腦自己的書庫不受影響。</li>
+  <li>系統匣選「登出伺服器」就回到這台電腦自己的書庫。</li>
+</ol>
+<p>連不到伺服器時，視窗會顯示說明頁：可以重試、讀已經存到這台電腦的章節，或暫時改用這台電腦的書庫。</p>
+<p class="fine">登入別台伺服器時，不能同時開放這台電腦成為伺服器。</p>
+
+<h3>幫伺服器抓章節</h3>
+<p>伺服器放在別的地方（例如國外的雲端主機），有些網站可能擋它。這時可以勾系統匣的「幫伺服器抓章節（伺服器在別的地方時）」：這台電腦會用它安裝的擴充，替伺服器抓那些章節再上傳。預設關閉；伺服器就在同一個家裡時用不到。</p>
+
+<h2>更新</h2>
+<p>Zuisho 每天檢查一次新版（系統匣可以關），找到後先下載並驗證，經你同意才更新並重新開啟。也可以從系統匣手動「檢查更新」。</p>
+</div></div>
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
+</footer>
+</body>
+</html>

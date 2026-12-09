@@ -34,3 +34,32 @@ details { border: 1px solid var(--line); border-radius: 10px; padding: .7rem 1re
 summary { cursor: pointer; font-weight: 600; }
 details p { margin: .6rem 0 .2rem; color: var(--dim); }
 footer { max-width: 1040px; margin: 2rem auto 0; padding: 1.5rem 1.25rem 3rem; border-top: 1px solid var(--line); color: var(--dim); }
+nav a.on { color: var(--accent); font-weight: 600; }
+.plain h1, .doc h1 { font-size: 2rem; margin: 0 0 1rem; }
+.plain h2, .doc h2 { margin-top: 2rem; }
+pre { background: var(--line); padding: .75rem 1rem; border-radius: 8px; overflow-x: auto; font-size: .9rem; }
+pre.wrap { white-space: pre-wrap; word-break: break-all; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { text-align: left; padding: .55rem .7rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+dt { font-weight: 700; margin-top: .8rem; }
+dd { margin: .2rem 0 0; color: var(--dim); }
+.with-side { display: grid; grid-template-columns: 200px 1fr; gap: 2.5rem; padding: 2rem 0; }
+.side { display: flex; flex-direction: column; gap: .15rem; position: sticky; top: 1rem; align-self: start; }
+.side a { color: var(--dim); text-decoration: none; padding: .3rem .6rem; border-radius: 8px; }
+.side a.on { color: var(--accent); background: var(--line); font-weight: 600; }
+.doc { min-width: 0; max-width: 46em; }
+@media (max-width: 760px) {
+  .with-side { grid-template-columns: 1fr; gap: 1rem; }
+  .side { position: static; flex-direction: row; flex-wrap: wrap; }
+}
+.log { grid-template-columns: 1fr 160px; }
+.toc-title { font-size: .8rem; color: var(--dim); padding: 0 .6rem .3rem; font-weight: 700; }
+.release { border-top: 1px solid var(--line); padding: 1.6rem 0 .6rem; margin-top: 1.2rem; }
+.release h2 { margin: 0; display: flex; align-items: center; gap: .6rem; }
+.release h2 a { text-decoration: none; }
+.release h3 { margin: 1.2rem 0 .3rem; font-size: 1rem; }
+.date { color: var(--dim); font-size: .9rem; margin: .2rem 0 1rem; }
+.badge { font-size: .75rem; font-weight: 700; color: var(--accent-ink); background: var(--accent); padding: .1rem .55rem; border-radius: 999px; }
+@media (max-width: 760px) { .log .toc { display: none; } }
+.side-title { font-size: .8rem; color: var(--dim); font-weight: 700; padding: .9rem .6rem .25rem; }
+.side-title:first-child { padding-top: 0; }

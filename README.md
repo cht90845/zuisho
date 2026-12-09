@@ -2,7 +2,7 @@
 
 自架式的漫畫、小說書庫與閱讀器。手機、電腦、自己的伺服器都能用，閱讀進度跨裝置同步。
 
-**官網與使用說明：https://cht90845.github.io/zuisho/**
+**官網：https://cht90845.github.io/zuisho/** · [使用說明](https://cht90845.github.io/zuisho/guide.html) · [常見問題](https://cht90845.github.io/zuisho/faq.html) · [更新紀錄](https://cht90845.github.io/zuisho/changelog.html)
 
 ## 下載（0.5.0）
 

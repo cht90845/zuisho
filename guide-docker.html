@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>伺服器（Docker） · Zuisho</title>
+<meta name="description" content="Zuisho：手機、電腦、自己的伺服器都能用的漫畫與小說書庫和閱讀器，閱讀進度跨裝置同步。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
+  <nav><a href="index.html">首頁</a><a href="download.html">下載</a><a href="guide.html" class=on>文件</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
+</header>
+<main>
+<div class="with-side"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html">開始之前</a><a href="guide-phone.html">只用手機</a><a href="guide-desktop.html">電腦版</a><a href="guide-docker.html" class=on>伺服器（Docker）</a><a href="guide-connect.html">從外面連回家</a><a href="guide-extensions.html">擴充與來源</a><a href="guide-offline.html">離線閱讀</a><a href="guide-fill.html">手機補齊</a><a href="guide-backup.html">備份與搬家</a><a href="guide-translate.html">翻譯</a><span class="side-title">其他</span><a href="faq.html">常見問題</a></aside><div class="doc"><h1>伺服器（Docker）</h1>
+<p>放在 NAS 或雲端主機上，24 小時開著。映像支援 amd64 與 arm64（例如 ARM 的雲端主機）。裡面包含 Zuisho、PostgreSQL 18 與擴充引擎三個容器。</p>
+<p class="fine">Docker 版的使用經驗比 Windows 版少；遇到問題歡迎回報。</p>
+
+<h2>安裝</h2>
+<ol>
+  <li>建一個資料夾，放進本版的 <a href="https://github.com/cht90845/zuisho/releases/download/v0.5.0/compose.yaml">compose.yaml</a> 與 <a href="https://github.com/cht90845/zuisho/releases/download/v0.5.0/env.example">env.example</a>。</li>
+  <li>把 <code>env.example</code> 複製成 <code>.env</code>，填入兩組長的隨機密碼：
+    <pre>openssl rand -hex 24</pre>
+    <code>DB_PASSWORD</code> 是資料庫的，<code>ENGINE_PASSWORD</code> 是擴充引擎的。兩個都只在主機內部使用。</li>
+  <li>啟動：<pre>docker compose up -d</pre></li>
+  <li>找到設定碼：<pre>docker compose logs zuisho | grep "setup code"</pre></li>
+  <li>用瀏覽器開 <code>http://主機:8080</code>，用設定碼建立第一個帳號（管理員）。</li>
+</ol>
+
+<h2>NAS 的資料夾</h2>
+<p>預設資料放在 Docker volume。想放在 NAS 的共用資料夾，在 <code>.env</code> 填路徑（<code>ZUISHO_DATA</code>、<code>ZUISHO_MEDIA</code>、<code>DB_DATA</code>…）。容器以 <code>ZUISHO_UID</code>:<code>ZUISHO_GID</code>（預設 10001）執行，資料夾要屬於這個使用者；Synology 可以用 SSH 執行 <code>id 帳號</code> 查到數字填進去。</p>
+<p>下載的章節（<code>ZUISHO_MEDIA</code>）最佔空間，適合放在大容量的共用資料夾。<code>ZUISHO_IMPORT</code> 是讓 Zuisho 掃描的你自己的檔案。</p>
+
+<h2>從外面連進來</h2>
+<p>用 https（Cloudflare Tunnel、Tailscale serve 或反向代理），並在 <code>.env</code> 設 <code>ZUISHO_COOKIE_SECURE=true</code>。見<a href="guide-connect.html">從外面連回家</a>。</p>
+
+<h2>更新</h2>
+<p>把 <code>.env</code> 的 <code>ZUISHO_IMAGE</code> 改成新版的映像（例如 <code>ghcr.io/cht90845/zuisho:新版本</code>），然後：</p>
+<pre>docker compose pull
+docker compose up -d</pre>
+<p>資料庫會自動升級。更新前建議先備份（下一段）。</p>
+
+<h2>備份</h2>
+<p>到網頁的「設定 → 維護」打開每晚自動備份，備份檔放在 <code>/data/backups</code>（<code>ZUISHO_DATA</code> 底下）。把這個資料夾另外複製到別處；不要直接複製資料庫正在使用的資料夾。</p>
+
+<h2>Cloudflare 輔助（選用）</h2>
+<p>有些網站有 Cloudflare 驗證。可以多開一個 FlareSolverr 容器：</p>
+<pre>docker compose --profile cloudflare up -d</pre>
+<p>再到「設定 → 來源 → Cloudflare 輔助」，網址填 <code>http://flaresolverr:8191</code>。</p>
+</div></div>
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
+</footer>
+</body>
+</html>

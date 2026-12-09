@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>常見問題 · Zuisho</title>
+<meta name="description" content="Zuisho：手機、電腦、自己的伺服器都能用的漫畫與小說書庫和閱讀器，閱讀進度跨裝置同步。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
+  <nav><a href="index.html">首頁</a><a href="download.html">下載</a><a href="guide.html" class=on>文件</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
+</header>
+<main>
+<div class="with-side"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html">開始之前</a><a href="guide-phone.html">只用手機</a><a href="guide-desktop.html">電腦版</a><a href="guide-docker.html">伺服器（Docker）</a><a href="guide-connect.html">從外面連回家</a><a href="guide-extensions.html">擴充與來源</a><a href="guide-offline.html">離線閱讀</a><a href="guide-fill.html">手機補齊</a><a href="guide-backup.html">備份與搬家</a><a href="guide-translate.html">翻譯</a><span class="side-title">其他</span><a href="faq.html" class=on>常見問題</a></aside><div class="doc"><h1>常見問題</h1>
+<details open><summary>Zuisho 有內建漫畫或小說來源嗎？</summary><p>沒有。Zuisho 只是書庫與閱讀器，不附任何擴充、擴充庫或內容，也不推薦任何來源。要讀什麼、從哪裡讀，由你自己決定並負責。</p></details>
+<details><summary>資料會傳到別的地方嗎？</summary><p>不會。資料都在你自己的裝置或伺服器上；Zuisho 沒有雲端服務，也不收集使用資料。會連到外部的只有你加入的來源、你開啟的功能（AniList、翻譯服務），以及檢查更新時讀取 GitHub 上的版本資訊。</p></details>
+<details><summary>有 iPhone 版嗎？</summary><p>沒有 iOS App。iPhone、iPad 可以用 Safari 開伺服器的網址，再「加入主畫面」當 App 使用；這需要 https（見<a href="guide-connect.html">從外面連回家</a>）。</p></details>
+<details><summary>安裝時 Android 或 Windows 說可能不安全？</summary><p>不是從 Google Play 安裝、或沒有付費程式碼簽章的程式都會這樣提示。Windows 按「其他資訊」→「仍要執行」。不放心的話，可以比對<a href="download.html">下載頁</a>上的 SHA-256 與簽章憑證。</p></details>
+<details><summary>原始碼公開嗎？</summary><p>不公開，軟體免費使用。用到的開源元件與授權聲明附在每個安裝包裡（App 的「設定 → 關於」、Windows 安裝目錄的 <code>THIRD-PARTY-NOTICES.txt</code>）。</p></details>
+</div></div>
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
+</footer>
+</body>
+</html>

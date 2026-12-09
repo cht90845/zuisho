@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>從外面連回家 · Zuisho</title>
+<meta name="description" content="Zuisho：手機、電腦、自己的伺服器都能用的漫畫與小說書庫和閱讀器，閱讀進度跨裝置同步。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
+  <nav><a href="index.html">首頁</a><a href="download.html">下載</a><a href="guide.html" class=on>文件</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
+</header>
+<main>
+<div class="with-side"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html">開始之前</a><a href="guide-phone.html">只用手機</a><a href="guide-desktop.html">電腦版</a><a href="guide-docker.html">伺服器（Docker）</a><a href="guide-connect.html" class=on>從外面連回家</a><a href="guide-extensions.html">擴充與來源</a><a href="guide-offline.html">離線閱讀</a><a href="guide-fill.html">手機補齊</a><a href="guide-backup.html">備份與搬家</a><a href="guide-translate.html">翻譯</a><span class="side-title">其他</span><a href="faq.html">常見問題</a></aside><div class="doc"><h1>從外面連回家</h1>
+<p>伺服器在家裡（Windows 版或 NAS）時，同一個網路裡用 <code>http://電腦或 NAS 的位址:8080</code> 就能連。在外面也要用，有幾種做法：</p>
+
+<h2>Tailscale（最簡單）</h2>
+<p>在伺服器和手機都裝 <a href="https://tailscale.com/">Tailscale</a> 並登入同一個帳號，手機就能用 Tailscale 給伺服器的位址連回家，不用在路由器開任何連接埠。</p>
+<p>想用 https（網頁版裝成 App、離線功能需要），可以在伺服器上用 <code>tailscale serve</code> 提供 https 網址。</p>
+
+<h2>Cloudflare Tunnel</h2>
+<p>有自己的網域時，可以用 Cloudflare Tunnel 給伺服器一個 https 網址。Docker 版要在 <code>.env</code> 設：</p>
+<pre>ZUISHO_COOKIE_SECURE=true
+ZUISHO_CLIENT_IP_HEADER=CF-Connecting-IP</pre>
+<p class="fine">公開到網路上時，請替每個帳號設定好的密碼，並考慮打開兩步驟驗證（「設定 → 帳號」）。</p>
+
+<h2>不建議</h2>
+<p>直接在路由器開連接埠、用純 http 對外。密碼與閱讀紀錄會以明文經過網路。</p>
+</div></div>
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
+</footer>
+</body>
+</html>

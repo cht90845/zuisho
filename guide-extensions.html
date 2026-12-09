@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>擴充與來源 · Zuisho</title>
+<meta name="description" content="Zuisho：手機、電腦、自己的伺服器都能用的漫畫與小說書庫和閱讀器，閱讀進度跨裝置同步。">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
+  <nav><a href="index.html">首頁</a><a href="download.html">下載</a><a href="guide.html" class=on>文件</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
+</header>
+<main>
+<div class="with-side"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html">開始之前</a><a href="guide-phone.html">只用手機</a><a href="guide-desktop.html">電腦版</a><a href="guide-docker.html">伺服器（Docker）</a><a href="guide-connect.html">從外面連回家</a><a href="guide-extensions.html" class=on>擴充與來源</a><a href="guide-offline.html">離線閱讀</a><a href="guide-fill.html">手機補齊</a><a href="guide-backup.html">備份與搬家</a><a href="guide-translate.html">翻譯</a><span class="side-title">其他</span><a href="faq.html">常見問題</a></aside><div class="doc"><h1>擴充與來源</h1>
+<p>Zuisho 本身不含任何來源。要讀線上的作品，需要自己加入擴充庫並安裝擴充：</p>
+<ul>
+  <li><strong>漫畫</strong>：Mihon 格式的擴充。擴充庫網址指向 <code>index.min.json</code>（或 <code>repo.json</code>）。</li>
+  <li><strong>小說</strong>：LNReader 格式的小說外掛，加入小說外掛庫的網址。</li>
+</ul>
+<p>Zuisho 不提供、也不推薦任何擴充庫。要使用什麼、從哪裡讀，由你自己決定並負責，請遵守當地法律與網站的規定。</p>
+
+<h2>在哪裡加</h2>
+<ul>
+  <li><strong>手機 App</strong>：「探索 → 擴充」。單機時擴充裝在手機上；連到伺服器時也能用伺服器的來源。已用系統安裝的 Mihon 擴充也會直接出現。</li>
+  <li><strong>網頁（伺服器、電腦版）</strong>：「設定 → 來源」加入擴充來源庫，再安裝擴充。管理員可以決定哪些帳號能使用來源。</li>
+</ul>
+
+<h2>網站擋伺服器時</h2>
+<ul>
+  <li>Cloudflare 驗證：「設定 → 來源」可以開啟網站手動通過驗證，或設定 Cloudflare 輔助（見 <a href="guide-docker.html">Docker</a>）。</li>
+  <li>伺服器打不開但手機可以：用<a href="guide-fill.html">手機補齊</a>，讓手機替伺服器抓。</li>
+  <li>伺服器在國外被擋：讓家裡的電腦<a href="guide-desktop.html">幫伺服器抓章節</a>。</li>
+</ul>
+
+<h2>對網站客氣一點</h2>
+<p>Zuisho 預設會限制向同一個網站要資料的速度（「設定 → 下載」、「設定 → 來源 → 來源限速」）。調得太快可能讓你的 IP 被網站封鎖。</p>
+</div></div>
+</main>
+<footer>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
+</footer>
+</body>
+</html>

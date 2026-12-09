@@ -3,106 +3,46 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Zuisho — 自架式漫畫與小說閱讀器</title>
+<title>Zuisho</title>
 <meta name="description" content="Zuisho：手機、電腦、自己的伺服器都能用的漫畫與小說書庫和閱讀器，閱讀進度跨裝置同步。">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="#"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
-  <nav><a href="#download">下載</a><a href="#guide">使用說明</a><a href="#faq">常見問題</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
+  <a class="brand" href="index.html"><img src="icon-192.png" alt="" width="32" height="32">Zuisho</a>
+  <nav><a href="index.html" class=on>首頁</a><a href="download.html">下載</a><a href="guide.html">文件</a><a href="changelog.html">更新紀錄</a><a href="https://github.com/cht90845/zuisho/releases">所有版本</a></nav>
 </header>
-
 <main>
 <section class="hero">
   <h1>你的書庫，<br>在你自己的裝置上。</h1>
   <p class="lead">Zuisho 是自架式的漫畫、小說書庫與閱讀器。手機可以單機用，電腦可以當家裡的伺服器，也可以放到 NAS 或雲端主機；書架、分類和閱讀進度在每台裝置之間同步。</p>
-  <p class="actions"><a class="button primary" href="#download">下載 0.5.0</a><a class="button" href="#guide">怎麼開始</a></p>
+  <p class="actions"><a class="button primary" href="download.html">下載 0.5.0</a><a class="button" href="guide.html">怎麼開始</a></p>
   <p class="fine">免費使用。Zuisho 不附任何擴充或內容。</p>
 </section>
 
 <section class="features">
-  <div><h3>三種裝置，一個書庫</h3><p>Android App、Windows 版與伺服器是同一套。手機和電腦都能單機使用，也都能登入同一台伺服器。</p></div>
-  <div><h3>擴充由你決定</h3><p>相容 Mihon 格式的漫畫擴充與 LNReader 格式的小說外掛。擴充庫由使用者自己加入，Zuisho 不預設任何來源。</p></div>
-  <div><h3>沒有網路也能讀</h3><p>把章節存到裝置上，離線照樣讀；離線時的閱讀進度，連回伺服器後自動送出，不會蓋掉其他裝置較新的進度。</p></div>
-  <div><h3>手機補齊</h3><p>伺服器開不了的來源，可以交給手機用它自己的擴充抓下來上傳，之後每台裝置都能讀。</p></div>
-  <div><h3>自己的檔案</h3><p>匯入電腦或 NAS 上的 CBZ、EPUB 等檔案，跟線上來源的作品放在同一個書架。</p></div>
-  <div><h3>本機翻譯（選用）</h3><p>可以接上自己電腦的 Ollama 翻譯漫畫與小說，資料不經過第三方。預設關閉。</p></div>
+  <div><h3>三種裝置，一個書庫</h3><p>Android App、Windows 版與伺服器是同一套。手機和電腦都能單機使用，也都能登入同一台伺服器。</p><p><a href="guide.html">怎麼選 →</a></p></div>
+  <div><h3>擴充由你決定</h3><p>相容 Mihon 格式的漫畫擴充與 LNReader 格式的小說外掛。擴充庫由使用者自己加入，Zuisho 不預設任何來源。</p><p><a href="guide-extensions.html">擴充與來源 →</a></p></div>
+  <div><h3>沒有網路也能讀</h3><p>章節存到裝置上，離線照樣讀；離線時的進度，連回伺服器後自動送出，不會蓋掉其他裝置較新的進度。</p><p><a href="guide-offline.html">離線閱讀 →</a></p></div>
+  <div><h3>手機補齊</h3><p>伺服器開不了的來源，交給手機用它自己的擴充抓下來上傳，之後每台裝置都能讀。</p><p><a href="guide-fill.html">手機補齊 →</a></p></div>
+  <div><h3>自己的檔案</h3><p>匯入電腦或 NAS 上的檔案，跟線上來源的作品放在同一個書架。也能讓 Mihon、KOReader 等 App 讀 Zuisho 的書庫。</p><p><a href="guide-backup.html">備份與搬家 →</a></p></div>
+  <div><h3>翻譯（選用）</h3><p>接上 OpenAI 相容的服務，或自己電腦上的 Ollama、LM Studio，翻譯漫畫頁面。預設關閉。</p><p><a href="guide-translate.html">翻譯 →</a></p></div>
 </section>
 
-<section id="download">
-  <h2>下載 <span class="ver">0.5.0</span></h2>
+<section class="plain">
+  <h2>從哪裡開始</h2>
   <div class="cards">
-    <article>
-      <h3>Android</h3>
-      <p>Android 8.0 以上。</p>
-      <a class="button primary" href="https://github.com/cht90845/zuisho/releases/download/v0.5.0/Zuisho-0.5.0.apk">下載 APK</a>
-      <p class="fine">第一次安裝時，Android 會要你允許瀏覽器安裝 App。之後的更新由 App 自己檢查。</p>
-    </article>
-    <article>
-      <h3>Windows</h3>
-      <p>Windows 10／11，64 位元。已內含所需的一切。</p>
-      <a class="button primary" href="https://github.com/cht90845/zuisho/releases/download/v0.5.0/Zuisho-Setup-0.5.0.exe">下載安裝程式</a>
-      <p class="fine">不需要系統管理員權限。資料放在 %LOCALAPPDATA%\Zuisho。</p>
-    </article>
-    <article>
-      <h3>伺服器（Docker）</h3>
-      <p>NAS 或雲端主機，amd64 與 arm64。</p>
-      <a class="button" href="https://github.com/cht90845/zuisho/releases/download/v0.5.0/compose.yaml">compose.yaml</a>
-      <a class="button" href="https://github.com/cht90845/zuisho/releases/download/v0.5.0/env.example">env.example</a>
-      <p class="fine">映像：<code>ghcr.io/cht90845/zuisho:0.5.0</code></p>
-    </article>
+    <article><h3>只有手機</h3><p>裝 Android App 就能用，資料都在手機上。</p><a href="guide-phone.html">只用手機 →</a></article>
+    <article><h3>手機＋家裡的電腦</h3><p>電腦裝 Windows 版並開放成伺服器，手機登入它，兩邊同步。</p><a href="guide-desktop.html">電腦版 →</a></article>
+    <article><h3>有 NAS 或雲端主機</h3><p>用 Docker 架伺服器，手機和電腦都登入它。</p><a href="guide-docker.html">伺服器（Docker）→</a></article>
   </div>
-  <p class="fine">每個檔案的 SHA-256 在該版的 <a href="https://github.com/cht90845/zuisho/releases/download/v0.5.0/SHA256SUMS.txt">SHA256SUMS.txt</a>。
-  Android 版簽章憑證 SHA-256：<code class="wrap">1a:e6:e3:78:5b:7b:3c:a7:a1:6f:b2:2e:e1:31:e6:d3:f6:0a:bd:e3:39:3f:f1:a0:f5:33:9b:92:3b:89:19:76</code></p>
 </section>
 
-<section id="guide">
-  <h2>使用說明</h2>
-
-  <h3>只用手機</h3>
-  <ol>
-    <li>安裝 APK，打開就能用，資料都在手機上。</li>
-    <li>到「探索 → 擴充」加入你要用的擴充庫網址，再安裝擴充（小說用小說外掛庫）。</li>
-    <li>從「探索」找作品，加到書架。章節可以存到手機，沒有網路也能讀。</li>
-  </ol>
-
-  <h3>電腦當家裡的伺服器</h3>
-  <ol>
-    <li>安裝 Windows 版。打開後它就是一個完整的書庫，只有這台電腦能用。</li>
-    <li>要讓手機、平板也用：在右下角系統匣的 Zuisho 圖示按右鍵，勾「開放成伺服器，讓手機、平板連線」，設定一組密碼。</li>
-    <li>選單裡會列出這台電腦的網址（按一下複製）。手機 App 到「設定 → 同步 → 連線到伺服器」，填這個網址和帳號密碼。</li>
-  </ol>
-  <p class="fine">在外面也要連回家：用 Tailscale 等工具讓手機連得到這台電腦，再用 Tailscale 給的網址登入。</p>
-
-  <h3>NAS 或雲端主機（Docker）</h3>
-  <ol>
-    <li>下載本版的 <code>compose.yaml</code> 與 <code>env.example</code>，放在同一個資料夾。</li>
-    <li>把 <code>env.example</code> 複製成 <code>.env</code>，填入兩組隨機密碼（例如 <code>openssl rand -hex 24</code>）。</li>
-    <li><code>docker compose up -d</code>，然後 <code>docker compose logs zuisho | grep "setup code"</code> 找到設定碼。</li>
-    <li>用瀏覽器開 <code>http://主機:8080</code>，用設定碼建立第一個帳號（管理員）。</li>
-  </ol>
-  <p class="fine">從外面連進來請用 https（Cloudflare Tunnel、Tailscale serve 或反向代理），並在 <code>.env</code> 設 <code>ZUISHO_COOKIE_SECURE=true</code>。</p>
-
-  <h3>電腦登入別台伺服器</h3>
-  <p>已經有伺服器（NAS、另一台電腦）時，Windows 版可以直接使用它的書庫：系統匣選「登入伺服器…」，填網址和帳號密碼。視窗會換成伺服器上的書庫，這台電腦自己的書庫不受影響，登出後就回來。連不到伺服器時，可以讀已經存到這台電腦的章節。</p>
-</section>
-
-<section id="faq">
-  <h2>常見問題</h2>
-  <details><summary>Zuisho 有內建漫畫或小說來源嗎？</summary><p>沒有。Zuisho 只是書庫與閱讀器，不附任何擴充、擴充庫或內容，也不推薦任何來源。要讀什麼、從哪裡讀，由使用者自己決定並負責。</p></details>
-  <details><summary>18+ 內容呢？</summary><p>預設關閉。管理員可以在設定裡為自己或其他帳號開啟。</p></details>
-  <details><summary>資料存在哪裡？會傳到你們那邊嗎？</summary><p>都在你自己的裝置或伺服器上。Zuisho 沒有雲端服務，也不收集使用資料。會連到外部的只有：你自己加入的來源、你自己開啟的功能（例如 AniList 追蹤），以及檢查更新時讀取 GitHub 上的版本資訊。</p></details>
-  <details><summary>可以從 Mihon 搬過來嗎？</summary><p>可以在「設定 → 備份」匯入 Mihon 的備份檔（.tachibk）：書架、分類與閱讀紀錄。擴充要在 Zuisho 裡重新安裝。</p></details>
-  <details><summary>原始碼在哪裡？</summary><p>Zuisho 的原始碼不公開，軟體免費使用。使用的開源元件與其授權聲明附在每個安裝包裡；以 MPL-2.0 授權的擴充引擎（Suwayomi-Server）未經修改，原始碼在其官方專案。</p></details>
-  <details><summary>Android 說這個 App 不安全？</summary><p>從 Google Play 以外安裝的 App 都會這樣提示。請確認檔案是從本頁或 GitHub Releases 下載，必要時比對 SHA-256 與簽章憑證。</p></details>
-</section>
 </main>
-
 <footer>
-  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a></p>
-  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。</p>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
 </footer>
 </body>
 </html>
