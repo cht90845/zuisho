@@ -1,0 +1,8 @@
+{
+    "version":  "0.5.2",
+    "url":  "https://github.com/cht90845/zuisho/releases/download/v0.5.2/Zuisho-Setup-0.5.2.exe",
+    "sha256":  "9c49c5e115975e77da24bb7524021685c940e9a5c89c8e840aa52fb907f6ad3c",
+    "size":  301983097,
+    "changelog":  "新功能：\n- 電腦版可以由 Komyaku（Zuisho 的啟動器，之後推出）安裝、更新與開啟；由 Komyaku 開啟時，更新交給 Komyaku，Zuisho 不另外檢查\n- 發布時多附一個免安裝 zip，給 Komyaku 使用\n改變：\n- App、電腦版、伺服器改從官網讀取更新資訊（同樣有發布金鑰簽章），GitHub Release 只放軟體本身",
+    "published_at":  "2026-12-11T16:43:03Z"
+}

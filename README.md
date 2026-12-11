@@ -4,13 +4,13 @@
 
 **官網：https://cht90845.github.io/zuisho/** · [使用說明](https://cht90845.github.io/zuisho/guide.html) · [常見問題](https://cht90845.github.io/zuisho/faq.html) · [更新紀錄](https://cht90845.github.io/zuisho/changelog.html)
 
-## 下載（0.5.1）
+## 下載（0.5.2）
 
 | | 檔案 | 說明 |
 |---|---|---|
-| Android | [Zuisho-0.5.1.apk](https://github.com/cht90845/zuisho/releases/download/v0.5.1/Zuisho-0.5.1.apk) | Android 8.0 以上。可以單機使用，也可以登入自己的伺服器 |
-| Windows | [Zuisho-Setup-0.5.1.exe](https://github.com/cht90845/zuisho/releases/download/v0.5.1/Zuisho-Setup-0.5.1.exe) | Windows 10／11（64 位元），不需要系統管理員權限。可以單機使用、開放成家裡的伺服器，或登入別台伺服器 |
-| 伺服器（Docker） | `ghcr.io/cht90845/zuisho:0.5.1` | NAS 或雲端主機。下載本版的 [compose.yaml](https://cht90845.github.io/zuisho/docker/compose.yaml) 與 [env.example](https://cht90845.github.io/zuisho/docker/env.example) |
+| Android | [Zuisho-0.5.2.apk](https://github.com/cht90845/zuisho/releases/download/v0.5.2/Zuisho-0.5.2.apk) | Android 8.0 以上。可以單機使用，也可以登入自己的伺服器 |
+| Windows | [Zuisho-Setup-0.5.2.exe](https://github.com/cht90845/zuisho/releases/download/v0.5.2/Zuisho-Setup-0.5.2.exe) | Windows 10／11（64 位元），不需要系統管理員權限。可以單機使用、開放成家裡的伺服器，或登入別台伺服器 |
+| 伺服器（Docker） | `ghcr.io/cht90845/zuisho:0.5.2` | NAS 或雲端主機。下載本版的 [compose.yaml](https://cht90845.github.io/zuisho/docker/compose.yaml) 與 [env.example](https://cht90845.github.io/zuisho/docker/env.example) |
 
 所有版本與更新內容：[Releases](https://github.com/cht90845/zuisho/releases)。檔案的 SHA-256 在每一版的 `SHA256SUMS.txt`。
 Android 版的簽章憑證 SHA-256：`1a:e6:e3:78:5b:7b:3c:a7:a1:6f:b2:2e:e1:31:e6:d3:f6:0a:bd:e3:39:3f:f1:a0:f5:33:9b:92:3b:89:19:76`
