@@ -1,4 +1,4 @@
-# Zuisho 0.5.0 server with Docker. Guide (Chinese): https://cht90845.github.io/zuisho/guide-docker.html
+# Zuisho 0.5.1 server with Docker. Guide (Chinese): https://cht90845.github.io/zuisho/guide-docker.html
 #
 #   1. Put this file and env.example in one folder; copy env.example to .env and fill in the two passwords.
 #   2. docker compose up -d
@@ -11,7 +11,7 @@ name: zuisho
 
 services:
   zuisho:
-    image: ${ZUISHO_IMAGE:-ghcr.io/cht90845/zuisho:0.5.0}
+    image: ${ZUISHO_IMAGE:-ghcr.io/cht90845/zuisho:0.5.1}
     restart: unless-stopped
     # Runs as 10001:10001. On a NAS whose shared folders belong to another account, set ZUISHO_UID/ZUISHO_GID in .env
     # to that account (Synology: `id <user>` over SSH).

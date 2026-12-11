@@ -17,7 +17,12 @@
 <div class="with-side log">
 <div class="doc"><h1>更新紀錄</h1>
 <p>Zuisho 每一版改了什麼。每一版的檔案在 <a href="https://github.com/cht90845/zuisho/releases">GitHub Releases</a>；App 與電腦版檢查到新版時，也會顯示同樣的內容。</p>
-<section class="release" id="v0.5.0"><h2><a href="https://github.com/cht90845/zuisho/releases/tag/v0.5.0">0.5.0</a> <span class="badge">最新</span></h2>
+<section class="release" id="v0.5.1"><h2><a href="https://github.com/cht90845/zuisho/releases/tag/v0.5.1">0.5.1</a> <span class="badge">最新</span></h2>
+<p class="date">2026-12-11</p>
+<h3>安全性</h3>
+<ul><li>App 與電腦版的檢查更新只看 Zuisho 在 GitHub 公開發布的最新版，網址寫死在程式裡，並且會檢查更新資訊上的發布金鑰簽章；沒有簽章或簽章不對的更新一律不安裝</li><li>電腦版系統匣的「更新網址…」與 App 設定裡的「更新網址」已移除；App 改成「自動檢查更新」開關（以前把更新網址清空的人維持關閉）</li><li>登入伺服器時，不再從伺服器取得 App 或電腦版的更新</li><li>伺服器不再提供 App 與電腦版的更新檔（/app/update.json 等；資料夾 app-updates 可以刪掉）</li><li>伺服器會檢查 Zuisho 公開發布的最低可用版本（同樣要有發布金鑰簽章）；版本太舊時停止服務並顯示「需要更新」，請管理員 docker compose pull 更新</li></ul>
+</section>
+<section class="release" id="v0.5.0"><h2><a href="https://github.com/cht90845/zuisho/releases/tag/v0.5.0">0.5.0</a></h2>
 <p class="date">2026-12-10</p>
 <p>第一個公開版本。</p>
 <h3>新功能</h3>
@@ -25,10 +30,10 @@
 <h3>改變</h3>
 <ul><li>舊的「同步到伺服器」已移除；有設定過的電腦會自動改成登入同一台伺服器，已經合併進來的資料都還在</li><li>App 與電腦版改從 Zuisho 的公開發布檢查更新</li></ul>
 </section>
-</div><aside class="side toc"><span class="toc-title">版本</span><a href="#v0.5.0">0.5.0</a></aside></div>
+</div><aside class="side toc"><span class="toc-title">版本</span><a href="#v0.5.1">0.5.1</a><a href="#v0.5.0">0.5.0</a></aside></div>
 </main>
 <footer>
-  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.0</p>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.5.1</p>
   <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
 </footer>
 </body>
