@@ -4,7 +4,7 @@
     <img src="./icon-192.png" alt="Zuisho" width="80"/>
 </a>
 
-# Zuisho 紫水晶
+# Zuisho
 
 ### 自己的漫畫、小說書庫
 手機、電腦、自己的伺服器都能用，閱讀進度跨裝置同步。
