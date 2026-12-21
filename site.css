@@ -63,3 +63,16 @@ dd { margin: .2rem 0 0; color: var(--dim); }
 @media (max-width: 760px) { .log .toc { display: none; } }
 .side-title { font-size: .8rem; color: var(--dim); font-weight: 700; padding: .9rem .6rem .25rem; }
 .side-title:first-child { padding-top: 0; }
+.center { text-align: center; }
+.hero.center .lead { margin: 0 auto; }
+.hero.center .actions { justify-content: center; }
+.logo { border-radius: 22px; }
+.hero.center h1 { margin: .8rem 0 .2rem; }
+.tagline { font-size: clamp(1.3rem, 3vw, 1.8rem); font-weight: 700; color: var(--accent); margin: 0 0 .6rem; }
+.release { display: flex; align-items: center; gap: 1rem; max-width: 640px; margin: 0 auto 2.5rem; padding: 1.2rem 1.5rem; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.release h3 { margin: .1rem 0 .2rem; font-size: 1.4rem; }
+.grow { flex: 1; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1rem; }
+.tiles article { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem 1.3rem; }
+.tiles h3 { margin-top: 0; }
+.tiles p { color: var(--dim); margin: 0 0 .6rem; }
