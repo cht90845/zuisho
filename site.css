@@ -76,3 +76,22 @@ dd { margin: .2rem 0 0; color: var(--dim); }
 .tiles article { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 1.2rem 1.3rem; }
 .tiles h3 { margin-top: 0; }
 .tiles p { color: var(--dim); margin: 0 0 .6rem; }
+/* 文件 like a documentation site: groups on the left, 此頁內容 on the right, previous / next at the bottom. */
+.docs { grid-template-columns: 210px minmax(0, 1fr); }
+.docs.has-outline { grid-template-columns: 210px minmax(0, 1fr) 170px; }
+.docs .side { border-right: 1px solid var(--line); padding-right: 1rem; }
+.docs .side a { font-size: .93rem; padding: .25rem .6rem; border-radius: 0; border-left: 2px solid transparent; }
+.docs .side a.on { background: none; border-left-color: var(--accent); }
+.docs .side-title { color: var(--ink); font-size: .9rem; }
+.outline { position: sticky; top: 1rem; align-self: start; display: flex; flex-direction: column; gap: .1rem; border-left: 1px solid var(--line); padding-left: .9rem; font-size: .85rem; }
+.outline a { color: var(--dim); text-decoration: none; padding: .15rem 0; }
+.outline a:hover { color: var(--accent); }
+.outline .toc-title { padding: 0 0 .3rem; color: var(--ink); }
+.doc h2 { scroll-margin-top: 1rem; }
+.steps { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.step { display: block; border: 1px solid var(--line); border-radius: 10px; padding: .7rem 1rem; text-decoration: none; font-weight: 600; }
+.step:hover { border-color: var(--accent); }
+.step span { display: block; font-size: .78rem; color: var(--dim); font-weight: 500; }
+.step.next { text-align: right; }
+@media (max-width: 1000px) { .docs.has-outline { grid-template-columns: 210px minmax(0, 1fr); } .outline { display: none; } }
+@media (max-width: 760px) { .docs, .docs.has-outline { grid-template-columns: 1fr; } .docs .side { border-right: 0; padding-right: 0; } }
