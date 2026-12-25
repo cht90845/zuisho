@@ -14,8 +14,8 @@
 
 ## 下載
 
-[![Android](https://img.shields.io/badge/Android-0.6.3-3ddc84?labelColor=27303D&logo=android&logoColor=FFFFFF)](https://github.com/cht90845/zuisho/releases/download/v0.6.3/Zuisho-0.6.3.apk)
-[![Windows](https://img.shields.io/badge/Windows-0.6.3-0078d4?labelColor=27303D)](https://github.com/cht90845/zuisho/releases/download/v0.6.3/Zuisho-Setup-0.6.3.exe)
+[![Android](https://img.shields.io/badge/Android-0.6.4-3ddc84?labelColor=27303D&logo=android&logoColor=FFFFFF)](https://github.com/cht90845/zuisho/releases/download/v0.6.4/Zuisho-0.6.4.apk)
+[![Windows](https://img.shields.io/badge/Windows-0.6.4-0078d4?labelColor=27303D)](https://github.com/cht90845/zuisho/releases/download/v0.6.4/Zuisho-Setup-0.6.4.exe)
 [![Docker](https://img.shields.io/badge/Docker-ghcr.io%2Fcht90845%2Fzuisho-2496ed?labelColor=27303D&logo=docker&logoColor=FFFFFF)](https://cht90845.github.io/zuisho/guide-docker.html)
 
 *Android 8.0 以上 · Windows 10／11（64 位元）· Windows 版也能透過 [Komyaku](https://cht90845.github.io/komyaku/) 安裝與更新*

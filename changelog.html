@@ -17,7 +17,12 @@
 <div class="with-side log">
 <div class="doc"><h1>更新紀錄</h1>
 <p>Zuisho 每一版改了什麼。每一版的檔案在 <a href="https://github.com/cht90845/zuisho/releases">GitHub Releases</a>；App 與電腦版檢查到新版時，也會顯示同樣的內容。</p>
-<section class="release" id="v0.6.3"><h2><a href="https://github.com/cht90845/zuisho/releases/tag/v0.6.3">0.6.3</a> <span class="badge">最新</span></h2>
+<section class="release" id="v0.6.4"><h2><a href="https://github.com/cht90845/zuisho/releases/tag/v0.6.4">0.6.4</a> <span class="badge">最新</span></h2>
+<p class="date">2026-12-25</p>
+<h3>手機離線翻譯</h3>
+<ul><li>Gemma 改在背景下載，通知列顯示進度、可以取消；斷網或 App 被關掉後會接著下載</li><li>Wi-Fi 和行動網路都能下載（建議用 Wi-Fi）</li><li>下載模型先用手機本身的 DNS，查不到才用設定的 DNS over HTTPS，解決部分手機抓不到的問題</li><li>下載失敗會說明原因並附錯誤代碼</li><li>「離線備援」的說明縮短，授權移到「開放原始碼授權」頁</li></ul>
+</section>
+<section class="release" id="v0.6.3"><h2>0.6.3</h2>
 <p class="date">2026-12-25</p>
 <h3>翻譯</h3>
 <ul><li>譯文放進原本的對話框裡，照原文的顏色、粗細和外框；圖上有外框的字會擦掉，再用周圍的顏色補回底圖</li><li>閱讀時上方有「原文／譯文」切換，每部作品各自記得</li><li>從外語來源下載章節時，預設連翻譯一起下載；名稱表改了只換名字，不用整話重翻</li><li>名稱表分成「這部作品」和「共同」：共同的詞（例如 ボス → BOSS）每部作品都套用，兩邊可以互相移動</li><li>名稱表會依人名、技能、地名、物品分類，並列出翻譯時找到的用語讓你採用</li><li>Google 拒絕翻譯時馬上停下，不再一直重試；手機可以下載離線翻譯（Gemma），被擋時改用它繼續翻</li><li>離線翻譯的模型從 Zuisho 自己的 GitHub 下載，失敗才改用原站；導覽和說明頁也加上離線翻譯</li><li>日文狀聲詞直接換成中文狀聲詞；作者、翻譯組的署名保留原樣</li><li>譯文預設橫排，設定裡可以改成照原文直排</li></ul>
@@ -73,10 +78,10 @@
 <h3>改變</h3>
 <ul><li>App、電腦版、伺服器改從官網讀取更新資訊（同樣有發布金鑰簽章），GitHub Release 只放軟體本身</li></ul>
 </section>
-</div><aside class="side toc"><span class="toc-title">版本</span><a href="#v0.6.3">0.6.3</a><a href="#v0.6.2">0.6.2</a><a href="#v0.6.1">0.6.1</a><a href="#v0.6.0">0.6.0</a><a href="#v0.5.2">0.5.2</a></aside></div>
+</div><aside class="side toc"><span class="toc-title">版本</span><a href="#v0.6.4">0.6.4</a><a href="#v0.6.3">0.6.3</a><a href="#v0.6.2">0.6.2</a><a href="#v0.6.1">0.6.1</a><a href="#v0.6.0">0.6.0</a><a href="#v0.5.2">0.5.2</a></aside></div>
 </main>
 <footer>
-  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.6.3</p>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/zuisho/releases">所有版本</a> · 目前版本 0.6.4</p>
   <p class="fine">Zuisho 是獨立專案，與任何漫畫、小說網站或其他閱讀器專案沒有關係。Zuisho 不附任何擴充或內容。</p>
 </footer>
 </body>
