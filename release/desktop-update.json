@@ -1,8 +1,8 @@
 {
-    "version":  "0.6.4",
-    "url":  "https://github.com/cht90845/zuisho/releases/download/v0.6.4/Zuisho-Setup-0.6.4.exe",
-    "sha256":  "9f189f2819b76004dedc7790fefe837115dc9f24b0af1730aa8329129707d77c",
-    "size":  303591959,
-    "changelog":  "手機離線翻譯：\n- Gemma 改在背景下載，通知列顯示進度、可以取消；斷網或 App 被關掉後會接著下載\n- Wi-Fi 和行動網路都能下載（建議用 Wi-Fi）\n- 下載模型先用手機本身的 DNS，查不到才用設定的 DNS over HTTPS，解決部分手機抓不到的問題\n- 下載失敗會說明原因並附錯誤代碼\n- 「離線備援」的說明縮短，授權移到「開放原始碼授權」頁",
-    "published_at":  "2026-12-25T15:35:15Z"
+    "version":  "0.6.5",
+    "url":  "https://github.com/cht90845/zuisho/releases/download/v0.6.5/Zuisho-Setup-0.6.5.exe",
+    "sha256":  "f227aa3d967c57ec17173badacddbb05574bab1ee8eaff97afc6ef37382cc8cc",
+    "size":  303593947,
+    "changelog":  "手機翻譯：\n- 譯文不再隨系統文字放大，也不會被切掉\n- 看漫畫時，目前這頁翻好就先出現\n- 正在看的那一話優先翻譯\n- 看完一話前，會先在背景翻好下一話（Wi-Fi）\n- 翻到一半離開 App，會在背景繼續翻完，通知列顯示進度、可以停止\n- 下載後的翻譯會顯示進度通知；重新打開 App 會馬上重試",
+    "published_at":  "2026-12-25T19:07:15Z"
 }
