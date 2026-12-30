@@ -63,10 +63,11 @@ services:
       retries: 10
     shm_size: 256mb
 
-  # Runs the extensions: Suwayomi-Server (MPL-2.0), the unmodified upstream image
-  # (source: https://github.com/Suwayomi/Suwayomi-Server). Only Zuisho talks to it.
+  # Runs the extensions: Suwayomi-Server (MPL-2.0, https://github.com/Suwayomi/Suwayomi-Server) with the few
+  # Android calls it lacks added; the changed source: https://github.com/cht90845/zuisho/tree/main/engine
+  # Only Zuisho talks to it.
   engine:
-    image: ${ENGINE_IMAGE:-ghcr.io/suwayomi/suwayomi-server:preview}
+    image: ${ENGINE_IMAGE:-ghcr.io/cht90845/zuisho:engine-20261230}
     restart: unless-stopped
     environment:
       AUTH_MODE: basic_auth
