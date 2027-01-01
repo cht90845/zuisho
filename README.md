@@ -14,11 +14,11 @@
 
 ## 下載
 
-[![Android](https://img.shields.io/badge/Android-0.6.7-3ddc84?labelColor=27303D&logo=android&logoColor=FFFFFF)](https://github.com/cht90845/zuisho/releases/download/v0.6.7/Zuisho-0.6.7.apk)
-[![Windows](https://img.shields.io/badge/Windows-0.6.7-0078d4?labelColor=27303D)](https://github.com/cht90845/zuisho/releases/download/v0.6.7/Zuisho-Setup-0.6.7.exe)
+[![Android](https://img.shields.io/badge/Android-0.6.8-3ddc84?labelColor=27303D&logo=android&logoColor=FFFFFF)](https://github.com/cht90845/zuisho/releases/download/v0.6.8/Zuisho-0.6.8.apk)
+[![Windows](https://img.shields.io/badge/Windows-0.6.8-0078d4?labelColor=27303D)](https://cht90845.github.io/komyaku/)
 [![Docker](https://img.shields.io/badge/Docker-ghcr.io%2Fcht90845%2Fzuisho-2496ed?labelColor=27303D&logo=docker&logoColor=FFFFFF)](https://cht90845.github.io/zuisho/guide-docker.html)
 
-*Android 8.0 以上 · Windows 10／11（64 位元）· Windows 版也能透過 [Komyaku](https://cht90845.github.io/komyaku/) 安裝與更新*
+*Android 8.0 以上 · Windows 10／11（64 位元）· Windows 版透過 [Komyaku](https://cht90845.github.io/komyaku/) 安裝與更新*
 
 [官網](https://cht90845.github.io/zuisho/) · [使用說明](https://cht90845.github.io/zuisho/guide.html) · [常見問題](https://cht90845.github.io/zuisho/faq.html) · [更新紀錄](https://cht90845.github.io/zuisho/changelog.html)
 

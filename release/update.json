@@ -1,10 +1,10 @@
 {
-    "version_code":  607,
-    "version_name":  "0.6.7",
-    "apk_url":  "https://github.com/cht90845/zuisho/releases/download/v0.6.7/Zuisho-0.6.7.apk",
-    "sha256":  "9895adfd2e5132ddeb0ff067904c0bb68c32d672f3c51c82e1f06e92f485da06",
-    "size":  51647744,
+    "version_code":  608,
+    "version_name":  "0.6.8",
+    "apk_url":  "https://github.com/cht90845/zuisho/releases/download/v0.6.8/Zuisho-0.6.8.apk",
+    "sha256":  "e098a5bc8da9428d9ad3762f0709f61dcda8a76738656912b62aade3179b2e18",
+    "size":  47370841,
     "min_sdk":  26,
-    "changelog":  "新功能：\n- 電腦版補上手機有的功能：漫畫與小說閱讀器、小說翻譯、章節書籤、群組、新章節通知\n- 新的下載頁：一部作品一列，可看清單或首頁圖，單話可暫停、拖拉改順序\n- 手機單機可以合併作品，停用、排序、拆開來源\n- 群組手機與電腦同步\n- 備份帶上合併、群組、小說、已安裝的擴充和本機作品的紀錄\n- 作品頁可從某一話起全部標為未讀\n修正：\n- 手機第一次登入伺服器不再刪掉單機的分類和匯入的作品\n- 電腦版包子漫畫 Plus 的圖片讀得出來\n- 來源更新不再蓋掉書名\n- 中斷的檢查更新接著做，不用重來\n- 翻譯：party 不再翻成政黨\n- 搜尋和來源列表返回後停在原處",
-    "published_at":  "2026-12-29T17:05:31Z"
+    "changelog":  "修正：\n- 網站查不到作品資料時，仍看得到、讀得到它的章節（手機、電腦、伺服器）\n- 閱讀器上下的工具列改回半透明漸層\n其他：\n- 手機版下載檔變小\n- 電腦版改由 Komyaku 安裝和更新，不再提供安裝程式；以前用安裝程式裝的請改用 Komyaku，資料會保留",
+    "published_at":  "2027-01-01T09:36:07Z"
 }
